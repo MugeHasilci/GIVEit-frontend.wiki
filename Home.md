@@ -28,9 +28,7 @@ Week 2
 
 ## Goals, Processes, MVP
 
-[Click here](https://docs.google.com/document/d/1PpPDx0PA54JjHtc0x29Mo5EywYkefm6XtfPe4i9qi9k/edit?usp=sharing) to see our team goals, how we planned to work, and a description of our minimum viable product.
-
-Goals
+### Goals
 
 Our team goals include:
 * Remembering to have fun!
@@ -43,7 +41,7 @@ Our team goals include:
 * Prioritising the wellbeing of the team, with small, regular check-ins.
 * Helping each other when we get stuck, possibly with a ‘20 minute rule’ for how long we should be blocked before asking for help.
 
-Processes
+### Processes
 
 How we plan to work:
 * Having standups every morning, approximately 10 minutes long. Keeping communication efficient and specific.
@@ -56,7 +54,7 @@ How we plan to work:
 * Documenting our learning formally in a project wiki and informally on Slack.
 * Writing blog posts to express longer thoughts about our learning achievements.
 
-MVP
+### MVP
 
 Our minimum viable product:
 * Two simple applications: a front-end React app for the user interface, a back-end Rails app (with a database) for the API.
