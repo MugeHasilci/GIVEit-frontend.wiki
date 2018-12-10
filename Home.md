@@ -29,3 +29,35 @@ Week 2
 ## Goals, Processes, MVP
 
 [Click here](https://docs.google.com/document/d/1PpPDx0PA54JjHtc0x29Mo5EywYkefm6XtfPe4i9qi9k/edit?usp=sharing) to see our team goals, how we planned to work, and a description of our minimum viable product.
+
+Goals
+
+Our team goals include:
+* Remembering to have fun!
+* Using good processes from the start.
+* Communicating well, building a culture of collaboration.
+* Making a polished final product.
+* Designing a professional-looking frontend, with a simple user interface.
+* Building a modular, scalable project, open for extension.
+* Sharing our understanding, and helping each other.
+* Prioritising the wellbeing of the team, with small, regular check-ins.
+* Helping each other when we get stuck, possibly with a ‘20 minute rule’ for how long we should be blocked before asking for help.
+
+Processes
+
+How we plan to work:
+* Having standups every morning, approximately 10 minutes long. Keeping communication efficient and specific.
+* Having retros at the end of each day, with longer retros and planning sessions at the end of each sprint (suggested length 2 days).
+* Facilitating flexible learning time for team members throughout the project.
+* TDDing everything where possible.
+* Approving pull requests into master, always by two people who didn’t write the PR.
+* Keeping the master branch stable, always deploying a stable build.
+* Modelling the flow between our various applications.
+* Documenting our learning formally in a project wiki and informally on Slack.
+* Writing blog posts to express longer thoughts about our learning achievements.
+
+MVP
+
+Our minimum viable product:
+* Two simple applications: a front-end React app for the user interface, a back-end Rails app (with a database) for the API.
+* Actions achievable for the MVP: Creating a listing, Showing a listing, Editing a listing, Deleting a listing, plus the location on the listing is a link to Google Maps.
