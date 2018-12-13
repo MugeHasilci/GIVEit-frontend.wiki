@@ -6,13 +6,13 @@ This is a space for our shared learning documentation.
 
 Week 1
 
-* Monday 10/12: Set up Rails app, researched the benefits of using normal and API-only configuration for Rails. Set up RSpec. Generated the listings model and listings controller. Set up Travis CI.
+* Monday 10/12: Set up Rails app, researched the benefits of using normal and API-only configuration for Rails. Set up RSpec. Generated the listings model and listings controller. Set up Travis CI. Did research into using React and set up a new React app.
 
-* Tuesday 11/12: Updated the README, plus some empty sections to fill in later. Added tests for listings controller. Changed database to PostgreSQL. Showing a listing. Creating a listing. Fixing Travis CI. 
+* Tuesday 11/12: Updated the README, plus some empty sections to fill in later. Added tests for listings controller. Changed database to PostgreSQL. Showing a listing. Creating a listing. Fixing Travis CI for back end. Set up Cypress to test front end. Testing form fields in React. Fixing Travis CI for front end. Refactored React app.
 
-* Wednesday 12/12: Refactoring the listings controller to use helper methods. Updating a listing. Deleting a listing. Basic CRUD features on the backend.
+* Wednesday 12/12: Refactoring the listings controller to use helper methods. Updating a listing. Deleting a listing. Basic CRUD features on the backend. Listings table in React app. Delete functionality in React app. Fixing Travis CI for front end. 
 
-* Thursday 13/12: Added linting and coverage to the backend. Integrating front and backend, researching CORS.
+* Thursday 13/12: Added linting and coverage to the backend. Integrating front and backend, researching CORS. Fixing Travis CI for front end. Research into Google Maps API. 
 
 * Friday 14/12: Some stuff
 
