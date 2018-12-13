@@ -6,10 +6,14 @@ This is a space for our shared learning documentation.
 
 Week 1
 
-* Monday 10/12: Some stuff
-* Tuesday 11/12: Some stuff
-* Wednesday 12/12: Some stuff
-* Thursday 13/12: Some stuff
+* Monday 10/12: Set up Rails app, researched the benefits of using normal and API-only configuration for Rails. Set up RSpec. Generated the listings model and listings controller. Set up Travis CI.
+
+* Tuesday 11/12: Updated the README, plus some empty sections to fill in later. Added tests for listings controller. Changed database to PostgreSQL. Showing a listing. Creating a listing. Fixing Travis CI. 
+
+* Wednesday 12/12: Refactoring the listings controller to use helper methods. Updating a listing. Deleting a listing. Basic CRUD features on the backend.
+
+* Thursday 13/12: Added linting and coverage to the backend. Integrating front and backend, researching CORS.
+
 * Friday 14/12: Some stuff
 
 Weekend
