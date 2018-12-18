@@ -14,7 +14,7 @@ Week 1
 
 * Thursday 13/12: Added linting and coverage to the backend. Integrating front and backend, researching CORS. Fixing Travis CI for front end. Research into Google Maps API. 
 
-* Friday 14/12: Some stuff
+* Friday 14/12: CRUD & Starting on Google Maps feature
 
 Weekend
 
@@ -23,8 +23,8 @@ Weekend
 
 Week 2
 
-* Monday 17/12: Some stuff
-* Tuesday 18/12: Some stuff
+* Monday 17/12: Using Geocoding API & Adding Markers and Infobox to Map for each Listing
+* Tuesday 18/12: Finishing Map implementation, Increasing test coverage & Material UI for styling, 
 * Wednesday 19/12: Some stuff
 * Thursday 20/12: Some stuff
 * Friday 21/12: Some stuff
