@@ -18,8 +18,8 @@ Week 1
 
 Weekend
 
-* Saturday 15/12: Some stuff
-* Sunday 16/12: Some stuff
+* Saturday 15/12: Researching Google Maps API integration with ReactJS applications.
+* Sunday 16/12: Researching Google Maps API integration with ReactJS applications.
 
 Week 2
 
