@@ -23,9 +23,9 @@ Weekend
 
 Week 2
 
-* Monday 17/12: Using Geocoding API & Adding Markers and Infobox to Map for each Listing
-* Tuesday 18/12: Finishing Map implementation, Increasing test coverage with more Jest/Enzyme unit tests & Material UI for styling
-* Wednesday 19/12: Form to make a new listing moved into sliding sidebar, Implementation of search re-centering the Map, More styling & unit tests
+* Monday 17/12: Using Geocoding API & Adding Markers and Infobox to Map for each Listing.
+* Tuesday 18/12: Finishing Map implementation, Increasing test coverage with more Jest/Enzyme unit tests & Material UI for styling.
+* Wednesday 19/12: Form to make a new listing moved into sliding sidebar, Implementation of search re-centering the Map, More styling & unit tests.
 * Thursday 20/12: Some stuff
 * Friday 21/12: Some stuff
 
